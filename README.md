@@ -36,6 +36,8 @@ We are not here simply to follow technological trends. We want to understand wha
 
 To make technology more accessible, transform ideas into practical solutions, and empower people to create beyond their technical limitations.
 
+---
+
 ## 🌍 Our Vision
 
 A future where the distance between having an idea and building something meaningful becomes smaller.
