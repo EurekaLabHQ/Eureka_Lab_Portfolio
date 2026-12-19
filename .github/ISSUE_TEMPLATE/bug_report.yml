@@ -1,0 +1,55 @@
+name: Bug Report
+description: Report a bug or unexpected behavior in an Eureka Lab project or website.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the bug or unexpected behavior.
+      placeholder: Tell us what you observed.
+    validations:
+      required: true
+
+  - type: input
+    id: location
+    attributes:
+      label: Where did you encounter this issue?
+      description: Include a page, project, feature, or URL if relevant.
+      placeholder: For example, the project page or a URL
+
+  - type: textarea
+    id: steps-to-reproduce
+    attributes:
+      label: Steps to reproduce
+      description: List the steps someone can follow to see the issue.
+      placeholder: |-
+        1. Go to ...
+        2. Select ...
+        3. Observe ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected-behavior
+    attributes:
+      label: What did you expect to happen?
+      description: Tell us what you expected to see instead.
+      placeholder: Describe the expected behavior.
+    validations:
+      required: true
+
+  - type: textarea
+    id: screenshots-or-logs
+    attributes:
+      label: Screenshots or logs
+      description: Add screenshots, error messages, or relevant logs if available.
+      placeholder: Paste logs here, or describe any attached screenshots.
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Share details that may help us reproduce the issue.
+      placeholder: For example, browser, operating system, and project version
