@@ -1,0 +1,42 @@
+name: General Feedback
+description: Share suggestions, usability feedback, documentation improvements, or other thoughts.
+title: "[Feedback]: "
+labels: ["feedback"]
+body:
+  - type: dropdown
+    id: feedback-category
+    attributes:
+      label: Feedback category
+      description: Choose the area your feedback relates to.
+      options:
+        - Website
+        - Documentation
+        - User Experience
+        - Project
+        - Community
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: feedback
+    attributes:
+      label: Your feedback
+      description: Share your thoughts, suggestions, or experience.
+      placeholder: Tell us what you think.
+    validations:
+      required: true
+
+  - type: textarea
+    id: suggested-improvements
+    attributes:
+      label: Suggested improvements
+      description: What could be changed or improved, if you have suggestions?
+      placeholder: Optional ideas for improvement
+
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Additional context
+      description: Add any examples or details that may help us understand your feedback.
+      placeholder: Optional supporting information
