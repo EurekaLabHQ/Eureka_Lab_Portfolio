@@ -1,3 +1,6 @@
+
+![Eureka Lab Logo](https://raw.githubusercontent.com/EurekaLabHQ/Eureka_Lab_Portfolio/main/eurekalab-logo-under-1mb.jpg)
+
 ## 🚀 Eureka Lab
 
 Ideas deserve to become reality.
